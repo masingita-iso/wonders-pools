@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wonders Pools and Thatching | Pools, thatch lapas and more across Gauteng and the Vaal</title>
+<meta name="description" content="Pool builds, renovations and repairs, thatch lapas and roofs, plumbing, painting and waterproofing. One honest, reliable team across Gauteng and the Vaal. Call or WhatsApp 071 983 7980.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#F3EBDF; --cream:#FBF7F1; --paper:#FFFDF9; --ink:#2B1E15; --ink2:#6E5A49; --brown:#8A5A33; --thatch:#C8955A; --caramel:#E3B77B;
+  --red:#C63D2A; --red2:#A93222; --aqua:#22A6BF; --aqua2:#7FD8E6; --line:rgba(43,30,21,.12);
+  --serif:'Fraunces',Georgia,serif; --body:'Manrope',system-ui,Arial,sans-serif;
+  --glass:rgba(255,253,249,.55); --glass-b:rgba(255,255,255,.6);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--sand);color:var(--ink);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+svg{display:block}
+.wrap{width:min(1240px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.02;font-variation-settings:"opsz" 144}
+h2{font-size:clamp(2.2rem,4.6vw,3.8rem)}
+h3{font-weight:500}
+em.s{font-style:italic;color:var(--red)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brown);margin-bottom:18px}
+.eyebrow::before{content:"";width:28px;height:1.5px;background:var(--red)}
+.lede{color:var(--ink2);margin-top:16px;max-width:50ch}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.glass{background:var(--glass);border:1px solid var(--glass-b);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);box-shadow:0 10px 40px rgba(43,30,21,.12)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:rgba(255,253,249,.92)}}
+
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 8px 0 26px;border-radius:99px;font-weight:700;font-size:15.5px;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn .ar{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18);transition:transform .25s}
+.btn:hover .ar{transform:rotate(-45deg)}
+.btn .ar svg{width:16px;height:16px}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 40px rgba(198,61,42,.32)}
+.btn-red:hover{background:var(--red2);box-shadow:0 18px 50px rgba(198,61,42,.42)}
+.btn-glass{padding-right:26px}
+.btn-glass svg{width:19px;height:19px;color:#1FAF58}
+.btn-ink{background:var(--ink);color:var(--cream)}
+
+/* ribbon */
+.ribbon{background:var(--ink);color:var(--caramel);font-size:13.5px;font-weight:600}
+.ribbon .wrap{display:flex;justify-content:center;align-items:center;gap:10px;min-height:40px;text-align:center;flex-wrap:wrap}
+.ribbon a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+/* header (floating glass) */
+header.top{position:sticky;top:10px;z-index:60;margin-top:10px}
+header.top .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px;padding:0 10px 0 18px;border-radius:99px}
+.brand{display:flex;align-items:center;gap:12px}
+.mark{width:42px;height:42px;border-radius:50%;background:conic-gradient(from 200deg,#C8955A,#8A5A33,#C8955A);display:grid;place-items:center;font:500 20px var(--serif);color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.4)}
+.brand b{display:block;font:600 17px var(--serif);letter-spacing:.06em}
+.brand small{display:block;font-size:10.5px;color:var(--ink2);letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+nav.links{display:flex;gap:30px;font-size:14.5px;font-weight:600;color:var(--ink2)}
+nav.links a{position:relative}
+nav.links a::after{content:"";position:absolute;left:0;right:100%;bottom:-4px;height:1.5px;background:var(--red);transition:right .25s}
+nav.links a:hover{color:var(--ink)}
+nav.links a:hover::after{right:0}
+.hcta{display:flex;gap:8px;align-items:center}
+.phone-pill{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;border-radius:99px;font-weight:700;font-size:14.5px}
+.phone-pill svg{width:16px;height:16px;color:var(--red)}
+.hq{min-height:48px;padding:0 22px;font-size:14.5px}
+
+/* HERO — rule of thirds:
+   copy on the left third, lapa on the right third line, waterline on the lower third line */
+.hero{position:relative;margin-top:-78px;min-height:min(900px,100svh);display:grid;overflow:hidden;isolation:isolate;border-radius:0 0 44px 44px}
+.scene{position:absolute;inset:-30px;z-index:-2}
+.scene svg{width:100%;height:100%}
+.scene .layer{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+#ripple{position:absolute;left:0;right:0;bottom:0;height:34%;width:100%;z-index:-1;pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(251,247,241,.92) 0%,rgba(251,247,241,.72) 30%,rgba(251,247,241,0) 56%)}
+.hero.night::after{background:linear-gradient(90deg,rgba(28,20,14,.85) 0%,rgba(28,20,14,.55) 32%,rgba(28,20,14,0) 58%)}
+.hero.night .hero-copy{color:#FBF1E4}
+.hero.night .hero-copy .sub{color:#E8D6C1}
+.hero.night .eyebrow{color:var(--caramel)}
+.hero-in{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr auto;padding:150px 0 34px}
+.hero-copy{grid-column:1/3;align-self:start;max-width:620px;transition:color .6s}
+.hero h1{font-size:clamp(3rem,6.6vw,6rem)}
+.hero .sub{font-size:19px;color:var(--ink2);margin-top:20px;max-width:42ch;transition:color .6s}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;padding:9px 14px;border-radius:99px;color:var(--ink)}
+.chip svg{width:15px;height:15px;color:var(--red)}
+
+/* time-of-day switch (bottom-right third intersection) */
+.tod{grid-column:3;justify-self:end;align-self:end;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.tod-seg{display:flex;padding:5px;border-radius:99px;position:relative}
+.tod-seg button{border:0;background:none;min-height:40px;padding:0 14px;border-radius:99px;font-size:13.5px;font-weight:700;color:var(--ink2);cursor:pointer;display:flex;gap:6px;align-items:center;transition:background .3s,color .3s}
+.tod-seg button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
+.tod-hint{font-size:12.5px;font-weight:600;color:var(--ink);padding:7px 12px;border-radius:99px}
+
+/* hotspots */
+.hot{position:absolute;z-index:3;transform:translate(-50%,-50%)}
+.hot>button{width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;background:rgba(255,253,249,.35);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 0 0 1px rgba(255,255,255,.7)}
+.hot>button i{width:16px;height:16px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(255,255,255,.9);transition:transform .25s}
+.hot>button:hover i,.hot.open>button i{transform:scale(1.25)}
+.hot .card{position:absolute;left:54px;top:50%;width:250px;padding:16px 18px;border-radius:20px;opacity:0;pointer-events:none;transform:translate(-8px,-50%);transition:opacity .25s,transform .25s;color:var(--ink)}
+.hot.left .card{left:auto;right:54px;transform:translate(8px,-50%)}
+.hot.open .card{opacity:1;pointer-events:auto;transform:translate(0,-50%)}
+.hot .card small{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.hot .card b{display:block;font:500 20px var(--serif);margin:2px 0 4px}
+.hot .card p{font-size:13.5px;color:var(--ink2);line-height:1.45}
+.hot .card a{display:inline-flex;gap:6px;align-items:center;margin-top:10px;font-size:13.5px;font-weight:700;color:var(--red)}
+.hot.h1{left:66.6%;top:38%}
+.hot.h2{left:56%;top:84%}
+.hot.h3{left:84%;top:66%}
+
+/* SVG scene colours by time of day */
+.scene{--s1:#BFE3F0;--s2:#F4E6CF;--s3:#F7D9A8;--sunA:1;--sunC:#FFF1C9;--far:#7E8F6E;--palm:#4F5E3E;--deck1:#E9DCC6;--deck2:#C9B595;--w1:#7FD8E6;--w2:#22A6BF;--w3:#0F6F8F;--glow:0;--lamp:0;--stars:0;--roofA:#E3B77B;--roofB:#B07D43;--roofC:#7B5126}
+.hero.gold .scene{--s1:#7C8FB8;--s2:#F0B486;--s3:#F7C871;--sunC:#FFD38A;--far:#5B5A44;--palm:#3C3523;--deck1:#E8C9A0;--deck2:#B38E64;--w1:#73CBD9;--w2:#1D8FAE;--w3:#0D5778;--glow:.35;--lamp:.5;--roofA:#F0B970;--roofB:#B9783A;--roofC:#76461E}
+.hero.night .scene{--s1:#0F1B33;--s2:#2B2A45;--s3:#5A3E4A;--sunA:0;--far:#1A2122;--palm:#121717;--deck1:#4A3D33;--deck2:#2E251E;--w1:#3FE0F0;--w2:#159AC0;--w3:#0A3E63;--glow:1;--lamp:1;--stars:1;--roofA:#9C7347;--roofB:#6E4A25;--roofC:#3E2812}
+.scene stop,.scene path,.scene rect,.scene circle,.scene ellipse{transition:stop-color .8s,fill .8s,opacity .8s}
+
+/* marquee */
+.strip{overflow:hidden;padding:26px 0}
+.marq{display:flex;gap:34px;width:max-content;font:400 28px var(--serif);font-style:italic;color:var(--brown)}
+.marq span{display:flex;align-items:center;gap:34px;white-space:nowrap}
+.marq span::after{content:"✦";font-style:normal;font-size:16px;color:var(--red)}
+
+section{padding:110px 0}
+.thirds{display:grid;grid-template-columns:1fr 2fr;gap:56px;align-items:start}
+.sticky-h{position:sticky;top:110px}
+
+/* bento with tilt */
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;perspective:1200px}
+.tile{position:relative;overflow:hidden;border-radius:28px;padding:26px;background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end;min-height:230px;transform-style:preserve-3d;transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s;will-change:transform}
+.tile:hover{box-shadow:0 24px 60px rgba(43,30,21,.16)}
+.tile .shine{position:absolute;inset:0;pointer-events:none;background:radial-gradient(300px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.35),transparent 50%);opacity:0;transition:opacity .3s;z-index:2}
+.tile:hover .shine{opacity:1}
+.tile h3{font-size:25px}
+.tile p{color:var(--ink2);font-size:15px;margin-top:6px}
+.tile .tag{position:absolute!important;top:20px;left:22px;z-index:3!important}
+.tile .art{position:absolute;inset:0;z-index:0;width:100%;height:100%;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.tile>*:not(.art):not(.shine){position:relative;z-index:1}
+.tag{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;border-radius:99px}
+.t-pool{grid-column:span 2;grid-row:span 2;min-height:480px;color:#fff}
+.t-pool p{color:rgba(255,255,255,.88)}
+.t-pool h3{font-size:clamp(30px,3.2vw,42px)}
+.t-pool .over{padding:18px 20px;border-radius:22px;background:rgba(43,30,21,.28);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.t-pool ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.t-pool li{font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:99px;background:rgba(255,255,255,.18)}
+.t-thatch{color:#fff;min-height:300px}
+.t-thatch p{color:rgba(255,255,255,.85)}
+.t-thatch::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(43,30,21,.75),transparent 60%)}
+.ico{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;background:#F6E4D7;color:var(--red);margin-bottom:auto}
+.ico svg{width:23px;height:23px}
+.t-cta{background:var(--red);color:#fff;justify-content:space-between;grid-column:span 3;flex-direction:row;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.t-cta p{color:#FBD9D2}
+.t-cta .btn{background:var(--cream);color:var(--ink)}
+
+/* before / after */
+.ba-wrap{display:grid;grid-template-columns:2fr 1fr;gap:56px;align-items:center}
+.ba{position:relative;border-radius:34px;overflow:hidden;aspect-ratio:16/10;user-select:none;touch-action:pan-y;box-shadow:0 30px 80px rgba(43,30,21,.2)}
+.ba svg{position:absolute;inset:0;width:100%;height:100%}
+.ba .after{clip-path:inset(0 0 0 var(--x,50%))}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:#fff;transform:translateX(-1px);pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:var(--x,50%);width:60px;height:60px;border-radius:50%;color:var(--ink);transform:translate(-50%,-50%);display:grid;place-items:center;pointer-events:none}
+.ba .knob svg{width:24px;height:24px}
+.ba .lab{position:absolute;top:18px;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:7px 13px;border-radius:99px;pointer-events:none}
+.ba .lab.l{left:18px}.ba .lab.r{right:18px;background:var(--red);color:#fff;border-color:transparent}
+.ba-stats{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+
+/* values */
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-radius:28px;overflow:hidden;border:1px solid var(--line)}
+.val{padding:28px 24px;background:var(--cream);transition:background .3s}
+.val:hover{background:var(--paper)}
+.val b{display:block;font:500 23px var(--serif);margin:10px 0 6px}
+.val p{color:var(--ink2);font-size:15px}
+.val .k{font:italic 400 16px var(--serif);color:var(--red)}
+
+/* process on photo-like band with glass steps */
+.proc{position:relative;border-radius:44px;overflow:hidden;padding:90px clamp(20px,5vw,64px);isolation:isolate;color:#fff}
+.proc>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.proc h2{max-width:14ch}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
+.st{padding:28px 24px;border-radius:26px;background:rgba(255,253,249,.14);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);transition:transform .3s,background .3s}
+.st:hover{transform:translateY(-4px);background:rgba(255,253,249,.22)}
+.st .n{font:italic 400 18px var(--serif);color:var(--caramel)}
+.st h3{font-size:25px;margin:14px 0 8px}
+.st p{color:rgba(255,255,255,.85);font-size:15px}
+
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px}
+.areas button{border:1px solid var(--line);background:var(--paper);padding:11px 18px;border-radius:99px;font-size:15px;font-weight:600;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.areas button:hover{transform:translateY(-2px);border-color:var(--red)}
+.areas button[aria-pressed=true]{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.area-note{margin-top:18px;font-size:15px;color:var(--ink2);min-height:1.6em}
+.area-note b{color:var(--ink)}
+
+/* quote builder */
+.qb{display:grid;grid-template-columns:1fr 2fr;border-radius:40px;overflow:hidden;background:var(--paper);box-shadow:0 30px 80px rgba(43,30,21,.12)}
+.qb-side{padding:44px 34px;background:var(--ink);color:var(--cream);position:relative;overflow:hidden}
+.qb-side::after{content:"";position:absolute;right:-30%;bottom:-30%;width:90%;aspect-ratio:1;background:radial-gradient(circle,rgba(198,61,42,.45),transparent 62%)}
+.qb-side .eyebrow{color:var(--caramel)}
+.qb-side h2{font-size:clamp(2rem,3.4vw,2.9rem);position:relative}
+.qb-side ul{list-style:none;margin-top:24px;display:grid;gap:12px;font-size:15px;color:#E8D6C1;position:relative}
+.qb-side li{display:flex;gap:10px}
+.qb-side li svg{width:18px;height:18px;color:var(--caramel);flex:none;margin-top:3px}
+form.q{padding:38px 34px;display:grid;gap:20px}
+.q fieldset{border:0}
+.q legend{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin-bottom:10px}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:56px;padding:8px 10px;border-radius:16px;border:1px solid var(--line);background:var(--cream);font-size:14.5px;font-weight:600;cursor:pointer;transition:background .2s,border-color .2s,color .2s,transform .2s}
+.opt span:hover{transform:translateY(-2px)}
+.opt input:checked+span{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.opt input:focus-visible+span{outline:3px solid var(--red);outline-offset:2px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.q label.f{display:grid;gap:6px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.q input[type=text],.q textarea{min-height:54px;padding:12px 16px;border-radius:16px;border:1px solid rgba(43,30,21,.2);background:var(--cream);font-size:16px;text-transform:none;letter-spacing:0;font-weight:500}
+.q textarea{min-height:92px;resize:vertical}
+.q .btn{justify-content:space-between;width:100%}
+.msg{font-size:14px;min-height:1.2em;font-weight:600}
+.msg.err{color:var(--red)}
+
+/* faq */
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:78px;font:400 23px var(--serif)}
+summary::-webkit-details-marker{display:none}
+.pm{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;flex:none;transition:transform .3s,background .3s,color .3s}
+details[open] .pm{transform:rotate(45deg);background:var(--red);color:#fff;border-color:transparent}
+details p{color:var(--ink2);padding:0 56px 24px 0}
+
+/* final */
+.final{position:relative;overflow:hidden;border-radius:44px;padding:96px clamp(20px,6vw,80px);background:var(--ink);color:var(--cream);display:grid;grid-template-columns:2fr 1fr;gap:30px;align-items:end;isolation:isolate}
+.final::before{content:"";position:absolute;left:-10%;top:-60%;width:70%;aspect-ratio:1;z-index:-1;background:radial-gradient(circle,rgba(200,149,90,.4),transparent 60%)}
+.final::after{content:"";position:absolute;right:-15%;bottom:-70%;width:70%;aspect-ratio:1;z-index:-1;background:radial-gradient(circle,rgba(198,61,42,.45),transparent 60%)}
+.final .eyebrow{color:var(--caramel)}
+.final h2{font-size:clamp(2.6rem,5.4vw,4.6rem)}
+.final em.s{color:var(--caramel)}
+.final p{color:#E8D6C1;margin-top:16px;max-width:44ch}
+.final .ctas{flex-direction:column;margin:0}
+.final .btn{justify-content:space-between}
+.final .btn-glass{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff;box-shadow:none}
+.assure{display:flex;gap:18px;flex-wrap:wrap;margin-top:24px;font-size:14px;color:#E8D6C1}
+.assure span{display:flex;gap:8px;align-items:center}
+.assure svg{width:16px;height:16px;color:var(--caramel)}
+
+footer{padding:70px 0 120px;color:var(--ink2);font-size:15px}
+.foot{display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px}
+.foot h4{font:500 19px var(--serif);color:var(--ink);margin-bottom:12px}
+.foot li{list-style:none;margin-bottom:7px}
+.foot a:hover{color:var(--red)}
+.copy{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13.5px}
+
+.mbar{display:none}
+
+.rv{opacity:1}
+@media (prefers-reduced-motion:no-preference){
+  .js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .js .rv.in{opacity:1;transform:none}
+  .marq{animation:mq 44s linear infinite}
+  .strip:hover .marq{animation-play-state:paused}
+  @keyframes mq{to{transform:translateX(-50%)}}
+  .hot>button{animation:ring 2.6s ease-out infinite}
+  @keyframes ring{0%{box-shadow:0 0 0 1px rgba(255,255,255,.7),0 0 0 0 rgba(255,255,255,.55)}70%{box-shadow:0 0 0 1px rgba(255,255,255,.7),0 0 0 16px rgba(255,255,255,0)}100%{box-shadow:0 0 0 1px rgba(255,255,255,.7),0 0 0 0 rgba(255,255,255,0)}}
+  .sway{animation:sway 9s ease-in-out infinite;transform-origin:bottom center;transform-box:fill-box}
+  @keyframes sway{50%{transform:rotate(2.2deg)}}
+  .caus{animation:caus 7s ease-in-out infinite alternate}
+  @keyframes caus{to{transform:translateX(-34px)}}
+  .tile:hover .art{transform:scale(1.04)}
+}
+
+@media (max-width:1020px){
+  nav.links,.phone-pill{display:none}
+  .thirds,.ba-wrap,.qb,.final{grid-template-columns:1fr}
+  .sticky-h{position:static}
+  .hero-copy{grid-column:1/-1}
+  .foot{grid-template-columns:1fr 1fr}
+  .hot.h1{left:72%}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .brand small{display:none}
+  header.top .bar{height:62px}
+  .hq{padding:0 16px}
+  .hero{min-height:auto;border-radius:0 0 30px 30px}
+  .hero::after{background:linear-gradient(180deg,rgba(251,247,241,.95) 0%,rgba(251,247,241,.82) 48%,rgba(251,247,241,0) 72%)}
+  .hero.night::after{background:linear-gradient(180deg,rgba(28,20,14,.9) 0%,rgba(28,20,14,.7) 48%,rgba(28,20,14,0) 72%)}
+  .hero-in{grid-template-columns:1fr;padding:118px 0 22px}
+  .hero .sub{font-size:17px}
+  .ctas .btn{width:100%;justify-content:space-between}
+  .tod{grid-column:1;justify-self:center;align-items:center;margin-top:250px}
+  .hot.h1{left:72%;top:63%}.hot.h2{left:30%;top:90%}.hot.h3{display:none}
+  .hot .card{width:210px}
+  section{padding:72px 0}
+  .bento,.vals,.steps{grid-template-columns:1fr}
+  .t-pool,.t-cta{grid-column:auto;grid-row:auto;min-height:400px}
+  .t-cta{min-height:0}
+  .proc{border-radius:30px;padding:56px 20px}
+  .opts{grid-template-columns:1fr 1fr}
+  .row2{grid-template-columns:1fr}
+  form.q,.qb-side{padding:28px 20px}
+  .qb{border-radius:30px}
+  .final{border-radius:30px;padding:56px 22px}
+  .foot{grid-template-columns:1fr}
+  details p{padding-right:0}
+  summary{font-size:20px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:6px;position:fixed;left:10px;right:10px;bottom:10px;z-index:70;padding:6px;border-radius:22px}
+  .mbar a{min-height:50px;border-radius:16px;display:flex;align-items:center;justify-content:center;gap:6px;font-weight:700;font-size:14.5px;background:rgba(255,255,255,.6)}
+  .mbar a svg{width:16px;height:16px}
+  .mbar a.go{background:var(--red);color:#fff}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--w1,#7FD8E6)"/><stop offset=".5" style="stop-color:var(--w2,#22A6BF)"/><stop offset="1" style="stop-color:var(--w3,#0F6F8F)"/></linearGradient>
+    <linearGradient id="waterDay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FE0EC"/><stop offset=".5" stop-color="#22A6BF"/><stop offset="1" stop-color="#0F6F8F"/></linearGradient>
+    <linearGradient id="roofG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--roofA,#E3B77B)"/><stop offset=".6" style="stop-color:var(--roofB,#B07D43)"/><stop offset="1" style="stop-color:var(--roofC,#7B5126)"/></linearGradient>
+    <linearGradient id="roofDay" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9C189"/><stop offset=".6" stop-color="#B07D43"/><stop offset="1" stop-color="#7B5126"/></linearGradient>
+    <pattern id="thatchP" width="9" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(8)"><path d="M2 0v14M6.5 0v14" stroke="#5E3C18" stroke-opacity=".32" stroke-width="1.1"/></pattern>
+  </defs>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></symbol>
+  <symbol id="ph" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="chk" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="lr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m9 6-6 6 6 6M15 6l6 6-6 6"/></symbol>
+  <symbol id="drop" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></symbol>
+  <symbol id="brush" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4l6 6-8 8H6v-6zM4 20h4"/></symbol>
+  <symbol id="roof" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12 12 4l9 8M6 10v9h12v-9M10 19v-5h4v5"/></symbol>
+  <symbol id="tank" viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 10h12M6 15h12" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></symbol>
+  <symbol id="dusk" viewBox="0 0 24 24"><path d="M3 18h18M6 14a6 6 0 0 1 12 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="ribbon"><div class="wrap">Sample made for Wonders Pools and Thatching · <a href="system/">See the quote follow-up system &rarr;</a></div></div>
+
+<header class="top"><div class="wrap"><div class="bar glass">
+  <a class="brand" href="#top" aria-label="Wonders Pools and Thatching, home"><span class="mark">W</span><span><b>WONDERS</b><small>Pools &amp; Thatching</small></span></a>
+  <nav class="links" aria-label="Main"><a href="#services">Services</a><a href="#work">Renovations</a><a href="#areas">Areas</a><a href="#faq">FAQ</a></nav>
+  <div class="hcta">
+    <a class="phone-pill" href="tel:+27719837980"><svg aria-hidden="true"><use href="#ph"/></svg>071 983 7980</a>
+    <a class="btn btn-red hq" href="#quote">Free quote</a>
+  </div>
+</div></div></header>
+
+<main id="top">
+<section class="hero" style="padding:0" id="hero">
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--s1)"/><stop offset=".62" style="stop-color:var(--s2)"/><stop offset="1" style="stop-color:var(--s3)"/></linearGradient>
+        <radialGradient id="sunG"><stop offset="0" style="stop-color:var(--sunC)"/><stop offset=".45" style="stop-color:var(--sunC);stop-opacity:.5"/><stop offset="1" style="stop-color:var(--sunC);stop-opacity:0"/></radialGradient>
+        <radialGradient id="poolGlow"><stop offset="0" stop-color="#9FF6FF"/><stop offset="1" stop-color="#9FF6FF" stop-opacity="0"/></radialGradient>
+        <radialGradient id="lampG"><stop offset="0" stop-color="#FFD58A"/><stop offset="1" stop-color="#FFB547" stop-opacity="0"/></radialGradient>
+        <linearGradient id="deck" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--deck1)"/><stop offset="1" style="stop-color:var(--deck2)"/></linearGradient>
+        <clipPath id="poolClip"><path d="M210 652 L1472 652 L1560 900 L100 900 Z"/></clipPath>
+      </defs>
+      <g class="layer" data-d="6"><rect x="-40" y="-40" width="1680" height="980" fill="url(#sky)"/>
+        <g fill="#fff" style="opacity:var(--stars)"><circle cx="210" cy="90" r="1.6"/><circle cx="420" cy="160" r="1.1"/><circle cx="760" cy="70" r="1.4"/><circle cx="980" cy="140" r="1"/><circle cx="1320" cy="60" r="1.6"/><circle cx="1480" cy="180" r="1.1"/><circle cx="600" cy="220" r="1"/><circle cx="1180" cy="210" r="1.2"/><circle cx="300" cy="260" r="1"/></g>
+        <circle cx="1220" cy="430" r="300" fill="url(#sunG)" style="opacity:var(--sunA)"/>
+        <circle cx="1220" cy="430" r="46" style="fill:var(--sunC);opacity:var(--sunA)"/>
+        <circle cx="1300" cy="150" r="34" fill="#F4EFE2" style="opacity:var(--stars)"/>
+      </g>
+      <g class="layer" data-d="12"><path d="M-40 560 Q120 515 230 546 T470 536 T720 552 T990 534 T1270 548 T1640 530 V660 H-40Z" style="fill:var(--far)"/></g>
+      <g class="layer" data-d="20">
+        <g class="sway"><path d="M1490 640 C1486 520 1498 430 1512 360" fill="none" style="stroke:var(--palm)" stroke-width="13"/><path style="fill:var(--palm)" d="M1512 360c-62-10-114 20-134 52 42-21 92-31 134-42Zm0 0c52-31 114-31 144-10-52 0-104 5-144 10Zm0 0c-21-52-72-83-114-83 41 26 83 57 114 83Zm0 0c31-52 83-72 124-62-46 15-88 41-124 62Zm0 0c10 52-10 104-31 124 10-46 21-88 31-124Z"/></g>
+        <g class="sway" style="animation-delay:-4s"><path d="M140 640 C140 540 130 460 112 400" fill="none" style="stroke:var(--palm)" stroke-width="11"/><path style="fill:var(--palm)" d="M112 400c-52-5-93 26-108 52 36-21 72-36 108-52Zm0 0c41-26 93-26 119-5-41 0-83 0-119 5Zm0 0c-16-46-57-72-93-72 31 21 67 46 93 72Zm0 0c26-41 67-57 103-50-39 13-74 31-103 50Z"/></g>
+      </g>
+      <!-- lapa on the right third line (x≈1067) -->
+      <g class="layer" data-d="16">
+        <ellipse cx="1067" cy="644" rx="236" ry="16" fill="#000" opacity=".18"/>
+        <circle cx="1067" cy="560" r="170" fill="url(#lampG)" style="opacity:var(--lamp)"/>
+        <rect x="905" y="470" width="14" height="172" fill="#5A3A18"/><rect x="1215" y="470" width="14" height="172" fill="#5A3A18"/>
+        <rect x="1000" y="482" width="12" height="160" fill="#4A2F12"/><rect x="1122" y="482" width="12" height="160" fill="#4A2F12"/>
+        <path d="M1067 246 L1294 486 Q1067 522 840 486 Z" fill="url(#roofG)"/>
+        <path d="M1067 246 L1294 486 Q1067 522 840 486 Z" fill="url(#thatchP)"/>
+        <path d="M840 486 Q1067 524 1294 486" fill="none" stroke="#5E3C18" stroke-width="7" stroke-linecap="round"/>
+        <path d="M1060 246h14v-28h-14Z" fill="#5E3C18"/>
+        <circle cx="1067" cy="545" r="6" fill="#FFE3A3" style="opacity:calc(.3 + var(--lamp))"/>
+        <g fill="#6B4A2A"><rect x="990" y="590" width="154" height="10" rx="3"/><rect x="1004" y="600" width="6" height="40"/><rect x="1124" y="600" width="6" height="40"/></g>
+      </g>
+      <g class="layer" data-d="24">
+        <path d="M-40 618 H1640 V940 H-40Z" fill="url(#deck)"/>
+        <path d="M180 640 L1500 640 L1600 940 L50 940 Z" fill="#F2EBDD"/>
+        <path d="M210 652 L1472 652 L1560 940 L100 940 Z" fill="url(#water)"/>
+        <ellipse cx="820" cy="800" rx="520" ry="110" fill="url(#poolGlow)" style="opacity:calc(var(--glow) * .8)"/>
+        <g clip-path="url(#poolClip)" opacity=".55"><g class="caus" stroke="#E2FBFF" stroke-width="2" fill="none" stroke-linecap="round">
+          <path d="M80 700c60-14 120 14 180 0s120-14 180 0 120 14 180 0 120-14 180 0 120 14 180 0 120-14 180 0 120 14 180 0 120-14 180 0"/>
+          <path d="M40 762c70-16 140 16 210 0s140-16 210 0 140 16 210 0 140-16 210 0 140 16 210 0 140-16 210 0 140 16 210 0"/>
+          <path d="M20 836c80-18 160 18 240 0s160-18 240 0 160 18 240 0 160-18 240 0 160 18 240 0 160-18 240 0"/>
+        </g></g>
+        <path d="M1067 664 L1028 940 L1106 940 Z" fill="#FFE3A3" style="opacity:calc(.12 + var(--lamp) * .25)"/>
+        <g fill="#F2EBDD"><rect x="250" y="664" width="120" height="10" rx="3"/><rect x="242" y="694" width="140" height="10" rx="3" opacity=".7"/></g>
+      </g>
+    </svg>
+  </div>
+  <canvas id="ripple" aria-hidden="true"></canvas>
+
+  <div class="hot h1 left" data-svc="Thatch lapa or roof"><button type="button" aria-expanded="false" aria-label="About thatch lapas"><i></i></button>
+    <div class="card glass"><small>Thatching</small><b>Thatch lapas &amp; roofs</b><p>New lapas, re-thatching, repairs and waterproofing, built to last.</p><a href="#quote">Quote a lapa <svg width="14" height="14" aria-hidden="true"><use href="#arr"/></svg></a></div></div>
+  <div class="hot h2" data-svc="New pool build"><button type="button" aria-expanded="false" aria-label="About pool builds"><i></i></button>
+    <div class="card glass"><small>Pools</small><b>Pool builds &amp; renovations</b><p>Design and build, new installs and renovations, plus repairs and cleaning.</p><a href="#quote">Quote a pool <svg width="14" height="14" aria-hidden="true"><use href="#arr"/></svg></a></div></div>
+  <div class="hot h3 left" data-svc="Pool pump or plumbing"><button type="button" aria-expanded="false" aria-label="About pumps and plumbing"><i></i></button>
+    <div class="card glass"><small>Plumbing</small><b>Pumps &amp; pool plumbing</b><p>Pumps, filters, leaks and pipework, sorted properly.</p><a href="#quote">Quote a repair <svg width="14" height="14" aria-hidden="true"><use href="#arr"/></svg></a></div></div>
+
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="eyebrow">Gauteng &amp; the Vaal</span>
+      <h1>Your pool and lapa, done <em class="s">properly</em>.</h1>
+      <p class="sub">Pool builds, renovations and repairs, thatch lapas and roofs. One honest, reliable team, with clear quotes and no hidden costs.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="#quote">Get a free quote<span class="ar"><svg aria-hidden="true"><use href="#arr"/></svg></span></a>
+        <a class="btn btn-glass glass" href="https://wa.me/27719837980" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp us</a>
+      </div>
+      <div class="proof">
+        <span class="chip glass"><svg aria-hidden="true"><use href="#chk"/></svg>Clear quotes, no hidden costs</span>
+        <span class="chip glass"><svg aria-hidden="true"><use href="#chk"/></svg>We arrive when we say we will</span>
+      </div>
+    </div>
+    <div class="tod">
+      <div class="tod-seg glass" role="group" aria-label="See the pool by time of day">
+        <button type="button" aria-pressed="true" data-t="day"><svg width="15" height="15" aria-hidden="true"><use href="#sun"/></svg>Day</button>
+        <button type="button" aria-pressed="false" data-t="gold"><svg width="15" height="15" aria-hidden="true"><use href="#dusk"/></svg>Golden hour</button>
+        <button type="button" aria-pressed="false" data-t="night"><svg width="15" height="15" aria-hidden="true"><use href="#moon"/></svg>Night</button>
+      </div>
+      <span class="tod-hint glass">Tap the water · tap the dots</span>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="marq">
+  <span>Pool builds</span><span>Renovations</span><span>Thatch lapas</span><span>Re-thatching</span><span>Pumps &amp; plumbing</span><span>Outside painting</span><span>Waterproofing</span><span>Water tanks</span>
+  <span>Pool builds</span><span>Renovations</span><span>Thatch lapas</span><span>Re-thatching</span><span>Pumps &amp; plumbing</span><span>Outside painting</span><span>Waterproofing</span><span>Water tanks</span>
+</div></div>
+
+<section id="services" style="padding-top:40px">
+  <div class="wrap thirds">
+    <div class="sticky-h rv">
+      <span class="eyebrow">What we do</span>
+      <h2>One team for your <em class="s">pool</em>, lapa and home.</h2>
+      <p class="lede">No juggling three contractors. The team that quotes is the team that builds, from the first dig to the last bundle of thatch.</p>
+    </div>
+    <div class="bento">
+      <article class="tile t-pool tilt rv">
+        <svg class="art" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="520" fill="#D9C7A9"/>
+          <g fill="#C9B38F" opacity=".7"><rect y="0" width="600" height="60"/><path d="M0 60h600" stroke="#BCA47E"/></g>
+          <path d="M70 90 Q300 40 530 90 Q600 260 530 430 Q300 480 70 430 Q0 260 70 90Z" fill="#F4EEE2"/>
+          <path d="M92 110 Q300 66 508 110 Q568 260 508 410 Q300 454 92 410 Q32 260 92 110Z" fill="url(#waterDay)"/>
+          <g class="caus" stroke="#E2FBFF" stroke-width="2.2" fill="none" opacity=".5"><path d="M40 180c50-12 100 12 150 0s100-12 150 0 100 12 150 0 100-12 150 0"/><path d="M40 250c50-12 100 12 150 0s100-12 150 0 100 12 150 0 100-12 150 0"/><path d="M40 320c50-12 100 12 150 0s100-12 150 0 100 12 150 0 100-12 150 0"/></g>
+          <g><circle cx="470" cy="70" r="40" fill="#3F6B3A"/><circle cx="510" cy="50" r="30" fill="#4E7D45"/></g>
+        </svg>
+        <span class="shine"></span>
+        <span class="tag glass" style="color:var(--ink)">Pools</span>
+        <div class="over">
+          <h3>Pool design, build &amp; renovation</h3>
+          <p>New pools, renovations, repairs and maintenance, with pumps and pool plumbing done right.</p>
+          <ul><li>New builds</li><li>Renovations</li><li>Repairs &amp; leaks</li><li>Pumps &amp; filters</li><li>Cleaning</li></ul>
+        </div>
+      </article>
+      <article class="tile t-thatch tilt rv">
+        <svg class="art" viewBox="0 0 300 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="260" fill="#E7C99A"/><circle cx="230" cy="70" r="40" fill="#FFF1C9" opacity=".8"/><path d="M150 36 L272 156 Q150 176 28 156Z" fill="url(#roofDay)"/><path d="M150 36 L272 156 Q150 176 28 156Z" fill="url(#thatchP)"/><rect x="56" y="156" width="8" height="80" fill="#5A3A18"/><rect x="236" y="156" width="8" height="80" fill="#5A3A18"/><rect y="236" width="300" height="24" fill="#B9A27E"/></svg>
+        <span class="shine"></span>
+        <span class="tag glass" style="color:var(--ink)">Thatching</span>
+        <h3>Thatch lapas &amp; roofs</h3>
+        <p>New lapas, re-thatching, repairs and waterproofing.</p>
+      </article>
+      <article class="tile tilt rv"><span class="shine"></span><span class="ico"><svg aria-hidden="true"><use href="#drop"/></svg></span><h3>House plumbing</h3><p>Leaks, taps, toilets, geysers, pipes and drains.</p></article>
+      <article class="tile tilt rv"><span class="shine"></span><span class="ico"><svg aria-hidden="true"><use href="#roof"/></svg></span><h3>Roof &amp; waterproofing</h3><p>Leak detection, sealing, gutters and flashing.</p></article>
+      <article class="tile tilt rv"><span class="shine"></span><span class="ico"><svg aria-hidden="true"><use href="#brush"/></svg></span><h3>Outside painting</h3><p>Proper wall prep, roof paint and colour makeovers.</p></article>
+      <article class="tile tilt rv"><span class="shine"></span><span class="ico"><svg aria-hidden="true"><use href="#tank"/></svg></span><h3>Water tanks &amp; backup</h3><p>Tank to taps, shower and toilet. 1,000L to 5,250L.</p></article>
+      <article class="tile t-cta rv">
+        <div><h3 style="color:#fff">Not sure what you need?</h3><p>Send a photo on WhatsApp and we'll tell you honestly.</p></div>
+        <a class="btn" href="https://wa.me/27719837980" target="_blank" rel="noopener">Send a photo<span class="ar" style="background:var(--red);color:#fff"><svg aria-hidden="true"><use href="#arr"/></svg></span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="work" style="padding-top:0">
+  <div class="wrap ba-wrap">
+    <div class="ba rv" id="ba">
+      <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="800" height="500" fill="#A49A7C"/><rect width="800" height="120" fill="#C2B898"/>
+        <path d="M80 140 H720 L770 470 H30Z" fill="#B7AE9B"/>
+        <path d="M110 160 H690 L734 450 H66Z" fill="#5C7432"/>
+        <g fill="#41561F" opacity=".85"><ellipse cx="250" cy="300" rx="80" ry="20"/><ellipse cx="520" cy="360" rx="110" ry="24"/><ellipse cx="420" cy="230" rx="60" ry="14"/></g>
+        <g fill="#5C4A2E"><circle cx="200" cy="250" r="6"/><circle cx="600" cy="280" r="5"/><circle cx="380" cy="400" r="7"/><path d="M300 190l14-6 4 10-14 6z"/></g>
+        <path d="M80 140 H720" stroke="#8C8372" stroke-width="10" stroke-dasharray="40 14"/>
+      </svg>
+      <svg class="after" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="800" height="500" fill="#D9C7A9"/><rect width="800" height="120" fill="#E8DAC1"/>
+        <path d="M80 140 H720 L770 470 H30Z" fill="#F6F0E4"/>
+        <path d="M110 160 H690 L734 450 H66Z" fill="url(#waterDay)"/>
+        <g class="caus" stroke="#E2FBFF" stroke-width="2.4" fill="none" opacity=".55"><path d="M60 220c50-12 100 12 150 0s100-12 150 0 100 12 150 0 100-12 150 0 100 12 150 0"/><path d="M60 300c60-14 120 14 180 0s120-14 180 0 120 14 180 0 120-14 180 0"/><path d="M60 380c60-14 120 14 180 0s120-14 180 0 120 14 180 0 120-14 180 0"/></g>
+        <path d="M80 140 H720" stroke="#FFFFFF" stroke-width="10"/>
+      </svg>
+      <span class="lab l glass">Before</span><span class="lab r">After</span>
+      <span class="bar"></span><span class="knob glass"><svg aria-hidden="true"><use href="#lr"/></svg></span>
+      <input type="range" min="0" max="100" value="50" id="baR" aria-label="Drag to compare a green pool before and a clean pool after">
+    </div>
+    <div class="rv">
+      <span class="eyebrow">Renovations</span>
+      <h2>From green to <em class="s">swimmable</em>.</h2>
+      <p class="lede">Cracked plaster, leaks, tired pumps or a pool that won't stay clean. We find the cause, quote it clearly and fix it properly.</p>
+      <div class="ba-stats"><span class="chip glass"><svg aria-hidden="true"><use href="#lr"/></svg>Drag the slider</span></div>
+      <p style="font-size:13px;color:var(--ink2);margin-top:14px">Illustration. Your real before-and-after photos go here.</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap thirds">
+    <div class="rv"><span class="eyebrow">What to expect</span><h2>Built on <em class="s">honesty</em>.</h2></div>
+    <div class="vals rv">
+      <div class="val"><span class="k">i.</span><b>Honest quotes</b><p>Clear prices, no hidden costs.</p></div>
+      <div class="val"><span class="k">ii.</span><b>Reliable</b><p>We arrive when we say we will.</p></div>
+      <div class="val"><span class="k">iii.</span><b>Done right</b><p>Quality materials and skilled hands, first time.</p></div>
+      <div class="val"><span class="k">iv.</span><b>Clean work</b><p>We leave your place neat.</p></div>
+      <div class="val"><span class="k">v.</span><b>Customer first</b><p>Your satisfaction is our reputation.</p></div>
+      <div class="val"><span class="k">vi.</span><b>Who we serve</b><p>Homes, lodges, schools, churches and estates.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="proc rv">
+      <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs><linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8A5A33"/><stop offset=".55" stop-color="#5C3A1F"/><stop offset="1" stop-color="#2B1E15"/></linearGradient></defs>
+        <rect width="1200" height="600" fill="url(#pbg)"/>
+        <circle cx="980" cy="120" r="260" fill="#E3B77B" opacity=".28"/>
+        <circle cx="120" cy="560" r="240" fill="#C63D2A" opacity=".35"/>
+        <path d="M0 470 Q300 430 600 470 T1200 460 V600 H0Z" fill="url(#waterDay)" opacity=".55"/>
+        <path d="M760 60 L1040 330 Q760 370 480 330Z" fill="url(#thatchP)" opacity=".5"/>
+      </svg>
+      <span class="eyebrow" style="color:var(--caramel)">How it works</span>
+      <h2>Three steps to your <em class="s" style="color:var(--caramel)">first swim</em>.</h2>
+      <div class="steps">
+        <div class="st"><span class="n">Step one</span><h3>Tell us what you need</h3><p>WhatsApp, call or use the quote form. A photo helps.</p></div>
+        <div class="st"><span class="n">Step two</span><h3>Free site visit &amp; quote</h3><p>We come out, measure up and send a clear, written quote.</p></div>
+        <div class="st"><span class="n">Step three</span><h3>We build, you relax</h3><p>On time, neat, and checked with you before we leave.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="areas" style="padding-top:0">
+  <div class="wrap thirds">
+    <div class="rv"><span class="eyebrow">Where we work</span><h2>Across Gauteng and <em class="s">the Vaal</em>.</h2></div>
+    <div class="rv">
+      <div class="areas" id="areaBtns">
+        <button type="button" aria-pressed="false">Vanderbijlpark</button><button type="button" aria-pressed="false">Vereeniging</button><button type="button" aria-pressed="false">Sasolburg</button><button type="button" aria-pressed="false">Three Rivers</button><button type="button" aria-pressed="false">Parys</button><button type="button" aria-pressed="false">Fochville</button><button type="button" aria-pressed="false">Pretoria</button><button type="button" aria-pressed="false">Centurion</button><button type="button" aria-pressed="false">Midrand</button><button type="button" aria-pressed="false">Johannesburg</button>
+      </div>
+      <p class="area-note" id="areaNote">Tap your area to start a quote. Not listed? WhatsApp 071 983 7980 to check.</p>
+    </div>
+  </div>
+</section>
+
+<section id="quote" style="padding-top:0">
+  <div class="wrap qb rv">
+    <div class="qb-side">
+      <span class="eyebrow">Free quote</span>
+      <h2>Build your quote in <em class="s" style="color:var(--caramel)">30 seconds</em>.</h2>
+      <ul>
+        <li><svg aria-hidden="true"><use href="#chk"/></svg>Opens WhatsApp with everything filled in</li>
+        <li><svg aria-hidden="true"><use href="#chk"/></svg>Free site visit to measure up</li>
+        <li><svg aria-hidden="true"><use href="#chk"/></svg>Clear, written quote. No hidden costs</li>
+      </ul>
+    </div>
+    <form class="q" id="qf" novalidate>
+      <fieldset><legend>What do you need?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="svc" value="New pool build" checked><span>New pool</span></label>
+          <label class="opt"><input type="radio" name="svc" value="Pool renovation or repair"><span>Pool reno / repair</span></label>
+          <label class="opt"><input type="radio" name="svc" value="Pool pump or plumbing"><span>Pump / plumbing</span></label>
+          <label class="opt"><input type="radio" name="svc" value="Thatch lapa or roof"><span>Thatch lapa / roof</span></label>
+          <label class="opt"><input type="radio" name="svc" value="Roof or waterproofing"><span>Roof / waterproofing</span></label>
+          <label class="opt"><input type="radio" name="svc" value="Painting, plumbing or water tank"><span>Other home job</span></label>
+        </div>
+      </fieldset>
+      <fieldset><legend>When?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="when" value="As soon as possible" checked><span>ASAP</span></label>
+          <label class="opt"><input type="radio" name="when" value="In the next 1 to 3 months"><span>1 to 3 months</span></label>
+          <label class="opt"><input type="radio" name="when" value="Just getting prices"><span>Just pricing</span></label>
+        </div>
+      </fieldset>
+      <div class="row2">
+        <label class="f">Your name<input type="text" name="name" autocomplete="name"></label>
+        <label class="f">Town or area<input type="text" name="area" id="qArea" placeholder="e.g. Vanderbijlpark"></label>
+      </div>
+      <label class="f">Anything else? (optional)<textarea name="note" placeholder="Size, what's wrong, or what you have in mind"></textarea></label>
+      <p class="msg" id="qm" role="status"></p>
+      <button class="btn btn-red" type="submit">Send on WhatsApp<span class="ar"><svg aria-hidden="true"><use href="#arr"/></svg></span></button>
+    </form>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap thirds">
+    <div class="rv"><span class="eyebrow">Questions</span><h2>Good to <em class="s">know</em>.</h2><p class="lede">Something else? Ask us on WhatsApp.</p></div>
+    <div class="rv">
+      <details open><summary>Is the quote free?<span class="pm"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></summary><p>Yes. Tell us what you need and where you are, and we'll get back to you with a clear, honest quote.</p></details>
+      <details><summary>Do you build new pools and renovate old ones?<span class="pm"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></summary><p>Both. New pool design and builds, renovations, repairs, maintenance, pumps and pool plumbing.</p></details>
+      <details><summary>Can you build a lapa next to the pool?<span class="pm"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></summary><p>Yes. We build new thatch lapas and roofs, and re-thatch and waterproof existing ones, so one team handles the whole outdoor area.</p></details>
+      <details><summary>Do you work for businesses too?<span class="pm"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></summary><p>We work for homeowners, guesthouses and lodges, schools and churches, businesses and estates.</p></details>
+      <details><summary>Which areas do you cover?<span class="pm"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></summary><p>Across Gauteng and the Vaal, from Vanderbijlpark and Vereeniging to Pretoria, Centurion, Midrand and Johannesburg.</p></details>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap final rv">
+    <div>
+      <span class="eyebrow">Ready when you are</span>
+      <h2>Ready for a pool you <em class="s">love</em>?</h2>
+      <p>Tell us what you need and which area you're in. We'll come back with a clear, honest quote.</p>
+      <div class="assure"><span><svg aria-hidden="true"><use href="#chk"/></svg>Free quote</span><span><svg aria-hidden="true"><use href="#chk"/></svg>No hidden costs</span><span><svg aria-hidden="true"><use href="#chk"/></svg>One trusted team</span></div>
+    </div>
+    <div class="ctas">
+      <a class="btn btn-red" href="#quote">Get a free quote<span class="ar"><svg aria-hidden="true"><use href="#arr"/></svg></span></a>
+      <a class="btn btn-glass" href="tel:+27719837980"><svg aria-hidden="true" style="color:var(--caramel)"><use href="#ph"/></svg>Call 071 983 7980</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div class="foot">
+    <div><a class="brand" href="#top"><span class="mark">W</span><span><b>WONDERS</b><small>Pools &amp; Thatching</small></span></a><p style="margin-top:14px;max-width:34ch">We do it all. Honest &amp; reliable. Pools, thatching, plumbing, painting, roofing and waterproofing across Gauteng and the Vaal.</p></div>
+    <div><h4>Services</h4><ul><li><a href="#services">Pools</a></li><li><a href="#services">Thatching</a></li><li><a href="#services">Plumbing</a></li><li><a href="#services">Painting &amp; roofing</a></li><li><a href="#services">Water tanks</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+27719837980">071 983 7980</a></li><li><a href="https://wa.me/27719837980" target="_blank" rel="noopener">WhatsApp 071 983 7980</a></li><li><a href="mailto:info@wonderspools.co.za">info@wonderspools.co.za</a></li><li>Based in Gauteng</li></ul></div>
+  </div>
+  <div class="copy"><span>© 2026 Wonders Pools and Thatching</span><span>Sample by ISO · <a href="system/" style="text-decoration:underline">Follow-up system demo</a></span></div>
+</div></footer>
+
+<nav class="mbar glass" aria-label="Quick contact">
+  <a href="tel:+27719837980"><svg aria-hidden="true"><use href="#ph"/></svg>Call</a>
+  <a href="https://wa.me/27719837980" target="_blank" rel="noopener"><svg aria-hidden="true" style="color:#1FAF58"><use href="#wa"/></svg>WhatsApp</a>
+  <a class="go" href="#quote">Free quote</a>
+</nav>
+
+<script>
+document.documentElement.classList.add('js');
+var REDUCE=!matchMedia('(prefers-reduced-motion: no-preference)').matches;
+var FINE=matchMedia('(pointer: fine)').matches;
+var hero=document.getElementById('hero');
+
+/* time of day */
+(function(){
+  var bs=document.querySelectorAll('.tod-seg button');
+  bs.forEach(function(b){b.addEventListener('click',function(){
+    hero.classList.remove('gold','night');if(b.dataset.t!=='day')hero.classList.add(b.dataset.t);
+    bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  })});
+})();
+
+/* hotspots */
+(function(){
+  var hs=document.querySelectorAll('.hot');
+  function closeAll(except){hs.forEach(function(h){if(h!==except){h.classList.remove('open');h.querySelector('button').setAttribute('aria-expanded','false')}})}
+  hs.forEach(function(h){
+    var b=h.querySelector('button');
+    b.addEventListener('click',function(e){e.stopPropagation();var o=!h.classList.contains('open');closeAll(h);h.classList.toggle('open',o);b.setAttribute('aria-expanded',o)});
+    h.querySelector('.card a').addEventListener('click',function(){var r=document.querySelector('input[name=svc][value="'+h.dataset.svc+'"]');if(r)r.checked=true});
+  });
+  document.addEventListener('click',function(){closeAll()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
+})();
+
+/* parallax layers */
+(function(){
+  if(REDUCE||!FINE)return;
+  var ls=hero.querySelectorAll('.layer'),raf=0,tx=0,ty=0;
+  hero.addEventListener('pointermove',function(e){
+    var r=hero.getBoundingClientRect();tx=(e.clientX-r.left)/r.width-.5;ty=(e.clientY-r.top)/r.height-.5;
+    if(!raf)raf=requestAnimationFrame(function(){raf=0;ls.forEach(function(l){var d=+l.dataset.d;l.style.transform='translate('+(-tx*d)+'px,'+(-ty*d*.5)+'px)'})});
+  });
+  hero.addEventListener('pointerleave',function(){ls.forEach(function(l){l.style.transform=''})});
+})();
+
+/* signature: ripples that follow the pointer / tap */
+(function(){
+  if(REDUCE)return;
+  var c=document.getElementById('ripple'),x=c.getContext('2d'),rs=[],dpr=Math.min(devicePixelRatio||1,2),W,H,last=0,running=true;
+  function size(){W=c.clientWidth;H=c.clientHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)}
+  size();addEventListener('resize',size);
+  function add(px,py,big){rs.push({x:px,y:py,r:2,a:big?.95:.55,v:big?2.8:1.8})}
+  function local(e){var b=c.getBoundingClientRect();return{x:e.clientX-b.left,y:e.clientY-b.top,inside:e.clientY>=b.top+H*.1&&e.clientY<=b.bottom}}
+  hero.addEventListener('pointermove',function(e){var p=local(e),t=performance.now();if(p.inside&&t-last>70){last=t;add(p.x,p.y,false)}},{passive:true});
+  hero.addEventListener('pointerdown',function(e){if(e.target.closest('a,button'))return;var p=local(e);if(p.inside){add(p.x,p.y,true);setTimeout(function(){add(p.x,p.y,false)},160)}});
+  setInterval(function(){if(running&&rs.length<5)add(W*(.25+Math.random()*.65),H*(.3+Math.random()*.6),false)},1500);
+  new IntersectionObserver(function(e){running=e[0].isIntersecting}).observe(hero);
+  (function loop(){
+    requestAnimationFrame(loop);if(!running)return;
+    x.clearRect(0,0,W,H);
+    for(var i=rs.length-1;i>=0;i--){
+      var r=rs[i];r.r+=r.v;r.a*=.975;
+      if(r.a<.02){rs.splice(i,1);continue}
+      var sy=.26+.26*(r.y/H);
+      x.save();x.translate(r.x,r.y);x.scale(1,sy);
+      x.beginPath();x.arc(0,0,r.r,0,7);x.strokeStyle='rgba(240,253,255,'+r.a+')';x.lineWidth=2.4;x.stroke();
+      x.beginPath();x.arc(0,0,r.r*.7,0,7);x.strokeStyle='rgba(190,245,255,'+(r.a*.55)+')';x.lineWidth=1.4;x.stroke();
+      x.restore();
+    }
+  })();
+})();
+
+/* tilt + shine on tiles */
+(function(){
+  if(REDUCE||!FINE)return;
+  document.querySelectorAll('.tilt').forEach(function(t){
+    t.addEventListener('pointermove',function(e){
+      var r=t.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
+      t.style.transform='rotateX('+((.5-py)*6)+'deg) rotateY('+((px-.5)*8)+'deg) translateY(-4px)';
+      t.style.setProperty('--mx',px*100+'%');t.style.setProperty('--my',py*100+'%');
+    });
+    t.addEventListener('pointerleave',function(){t.style.transform=''});
+  });
+})();
+
+/* before / after */
+(function(){
+  var ba=document.getElementById('ba'),r=document.getElementById('baR');
+  function set(){ba.style.setProperty('--x',r.value+'%')}
+  r.addEventListener('input',set);set();
+})();
+
+/* areas -> quote */
+(function(){
+  var bs=document.querySelectorAll('#areaBtns button'),n=document.getElementById('areaNote'),qa=document.getElementById('qArea');
+  bs.forEach(function(b){b.addEventListener('click',function(){
+    bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+    qa.value=b.textContent;
+    n.innerHTML='Yes, we work in <b>'+b.textContent+'</b>. <a href="#quote" style="color:var(--red);font-weight:700">Get your free quote &rarr;</a>';
+  })});
+})();
+
+/* quote builder -> WhatsApp */
+(function(){
+  var f=document.getElementById('qf'),m=document.getElementById('qm');
+  f.addEventListener('input',function(){m.textContent='';m.className='msg'});
+  f.addEventListener('submit',function(e){
+    e.preventDefault();var d=new FormData(f),name=(d.get('name')||'').trim(),area=(d.get('area')||'').trim();
+    if(!name){m.textContent='Please add your name.';m.className='msg err';f.name.focus();return}
+    if(!area){m.textContent='Please add your town or area.';m.className='msg err';f.area.focus();return}
+    var t='Hi Wonders, I would like a free quote.\nJob: '+d.get('svc')+'\nWhen: '+d.get('when')+'\nName: '+name+'\nArea: '+area+((d.get('note')||'').trim()?'\nDetails: '+d.get('note').trim():'');
+    window.open('https://wa.me/27719837980?text='+encodeURIComponent(t),'_blank','noopener');
+    m.textContent='Opening WhatsApp with your quote request...';m.className='msg';
+  });
+})();
+
+/* reveal */
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e,i){e.style.transitionDelay=((i%4)*70)+'ms';io.observe(e)});
+})();
+</script>
+</body>
+</html>
