@@ -87,6 +87,16 @@ nav.links a:hover::after{right:0}
 .chip{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;padding:9px 14px;border-radius:99px;color:var(--ink)}
 .chip svg{width:15px;height:15px;color:var(--red)}
 
+/* photo hero */
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 60%;z-index:-3;transform:scale(1.04);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.hero.photo .scene{display:none}
+.hero.photo::after{background:linear-gradient(90deg,rgba(24,16,10,.82) 0%,rgba(24,16,10,.55) 34%,rgba(24,16,10,.05) 62%),linear-gradient(0deg,rgba(24,16,10,.45),transparent 35%)}
+.hero.photo .hero-copy{color:#fff}
+.hero.photo .hero-copy .sub{color:#F1E6D8}
+.hero.photo .eyebrow{color:var(--caramel)}
+.hero.photo h1 em.s{color:#E8553E}
+.hero.photo .tod-seg{display:none}
+.hero.photo #ripple{height:30%}
 /* time-of-day switch (bottom-right third intersection) */
 .tod{grid-column:3;justify-self:end;align-self:end;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
 .tod-seg{display:flex;padding:5px;border-radius:99px;position:relative}
@@ -345,7 +355,8 @@ footer{padding:70px 0 120px;color:var(--ink2);font-size:15px}
 </div></div></header>
 
 <main id="top">
-<section class="hero" style="padding:0" id="hero">
+<section class="hero photo" style="padding:0" id="hero">
+  <img class="hero-img" src="img/hero.jpg" alt="A thatched lapa beside a sparkling pool at golden hour" fetchpriority="high" onerror="this.remove();document.getElementById('hero').classList.remove('photo')">
   <div class="scene" aria-hidden="true">
     <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
       <defs>
@@ -673,10 +684,10 @@ var hero=document.getElementById('hero');
 /* parallax layers */
 (function(){
   if(REDUCE||!FINE)return;
-  var ls=hero.querySelectorAll('.layer'),raf=0,tx=0,ty=0;
+  var ls=hero.querySelectorAll('.layer,.hero-img'),raf=0,tx=0,ty=0;
   hero.addEventListener('pointermove',function(e){
     var r=hero.getBoundingClientRect();tx=(e.clientX-r.left)/r.width-.5;ty=(e.clientY-r.top)/r.height-.5;
-    if(!raf)raf=requestAnimationFrame(function(){raf=0;ls.forEach(function(l){var d=+l.dataset.d;l.style.transform='translate('+(-tx*d)+'px,'+(-ty*d*.5)+'px)'})});
+    if(!raf)raf=requestAnimationFrame(function(){raf=0;ls.forEach(function(l){var d=+(l.dataset.d||14);l.style.transform='translate('+(-tx*d)+'px,'+(-ty*d*.5)+'px)'+(l.classList.contains('hero-img')?' scale(1.06)':'')})});
   });
   hero.addEventListener('pointerleave',function(){ls.forEach(function(l){l.style.transform=''})});
 })();
